@@ -1,33 +1,93 @@
-# 🤖 ai-object-detection
-## 👋 About this project
-This is a web AI object detection. You can use it in your web browser. This web application uses the camera of your device to detect objects.
+# 🤖 AI Object Detection Web App
 
-## ⚙️ Features
+## 👋 About the Project
 
-- ✅ Toggle switch to turn AI on or off
-- ✅ Range slider to control frame rate
+This is a real-time AI-powered object detection web application that runs entirely in the browser. It uses the device camera to detect and classify objects instantly using machine learning.
 
-## 🖼️ Images
-<a href="https://ibb.co/JCNgfJr"><img src="https://i.ibb.co/3kwQDZS/preview-combined.jpg" alt="preview-combined" width="100%"></a>
+The system performs client-side inference, eliminating the need for any backend server while ensuring fast and efficient performance.
 
-## 💪 Try it
-If you are not convinced yet just try it out here: https://object-detection.ai.woody.pizza/
+---
 
-## 🌐 Multiple browser support
-Probably this will work with the most browsers, but here is a list which browsers I have tested: 
+## 🚀 Features
 
-|      Browser      | supported |
-|:-----------------:|:---------:|
-|      Firefox      |     ✅     |
-|      Chrome       |     ✅     |
-|        Edge       |     ✅     |
-| Internet Explorer |     ❌     |
+* 🎥 Real-time object detection using webcam
+* 🔘 Toggle switch to enable/disable detection
+* 🎚️ Adjustable frame rate control for performance tuning
+* 📦 Bounding boxes with object labels
+* 🌐 Runs directly in the browser
 
-| Mobile Browser | supported |
-|:--------------:|:---------:|
-|     Firefox    |     ✅     |
-|     Chrome     |     ✅     |
+---
+
+## 🖼️ Preview
+
+<a href="https://ibb.co/JCNgfJr">
+  <img src="https://i.ibb.co/3kwQDZS/preview-combined.jpg" alt="preview" width="100%">
+</a>
+
+---
+
+## 🧠 Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+* ml5.js
+* TensorFlow.js
+* Browser Web APIs
+
+---
+
+## ▶️ How to Run
+
+1. Open the project folder in Visual Studio Code
+2. Run using Live Server
+3. Allow camera access in the browser
+4. Enable detection using the toggle switch
+
+---
+
+## 🌐 Live Demo
+
+👉 https://object-detection.ai.woody.pizza/
+
+---
+
+## 🌍 Browser Support
+
+### Desktop
+
+| Browser           | Supported |
+| ----------------- | --------- |
+| Chrome            | ✅         |
+| Firefox           | ✅         |
+| Edge              | ✅         |
+| Internet Explorer | ❌         |
+
+### Mobile
+
+| Browser | Supported |
+| ------- | --------- |
+| Chrome  | ✅         |
+| Firefox | ✅         |
+
+---
 
 ## ✌️ Credits
-- [Materialize](https://materializecss.com/)
-- [ml5js](https://ml5js.org/)
+
+* Materialize CSS
+* ml5.js
+
+---
+
+## 💡 Future Improvements
+
+* 📸 Image capture feature
+* 🔢 Object counting
+* 🎯 Custom detection filters
+* 🔊 Voice feedback
+
+---
+
+## 📌 Author
+
+sowmya koppula
